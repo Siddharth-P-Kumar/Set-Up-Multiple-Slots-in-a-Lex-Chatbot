@@ -83,8 +83,6 @@ There was an error after I deployed my bot! The error was that the Lambda functi
 
 ---
 
-## Using the visual builder
-
 ---
 
 ---
